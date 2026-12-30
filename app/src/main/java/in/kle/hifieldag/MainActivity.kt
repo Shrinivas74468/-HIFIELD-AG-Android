@@ -1,4 +1,4 @@
-package in.kle.hifieldag
+package `in`.kle.hifieldag
 
 import android.content.ContentValues
 import android.content.Intent
